@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "superresolution-upscale-skill",
+  "scenario": "Rescuing Low-Bitrate 720p Video Frame Grab for 4K Thumbnail",
+  "tool": "https://superresolution.pro/upscale-image-to-4k",
+  "methodology": "https://superresolution.pro/methodology",
+  "input": {
+    "source": "frame-grab-720p.jpg",
+    "issues": [
+      "mpeg-blocking",
+      "soft-focus"
+    ],
+    "scale": "3x",
+    "target": "3840x2160"
+  },
+  "expectedQaOutcome": {
+    "cleanSkinAndEyes": true,
+    "zeroBlockingArtifacts": true
+  }
+}

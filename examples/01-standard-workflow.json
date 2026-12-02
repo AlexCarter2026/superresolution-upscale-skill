@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "superresolution-upscale-skill",
+  "scenario": "1024 px AI Artwork to 300-DPI 12x16 in Fine-Art Print",
+  "tool": "https://superresolution.pro/upscale-image-to-4k",
+  "methodology": "https://superresolution.pro/methodology",
+  "input": {
+    "source": "editorial-illustration-1024.png",
+    "scale": "4x",
+    "targetPx": "3600x4800",
+    "targetDpi": 300,
+    "export": "tiff-lzw"
+  },
+  "expectedQaOutcome": {
+    "crispLineWork": true,
+    "densityTagPpi": 300,
+    "zeroBanding": true
+  }
+}

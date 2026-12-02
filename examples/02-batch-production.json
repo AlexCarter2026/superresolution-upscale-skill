@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "superresolution-upscale-skill",
+  "scenario": "Shopify Catalog 600 px Legacy Thumbnails -> 2400 px Zoom Masters",
+  "tool": "https://superresolution.pro/upscale-image-to-4k",
+  "methodology": "https://superresolution.pro/methodology",
+  "input": {
+    "directory": "./legacy-skus",
+    "scale": "4x",
+    "outputFormat": "webp-q90",
+    "colorSpace": "sRGB"
+  },
+  "expectedQaOutcome": {
+    "zoomReady": true,
+    "labelTextPreserved": true
+  }
+}
